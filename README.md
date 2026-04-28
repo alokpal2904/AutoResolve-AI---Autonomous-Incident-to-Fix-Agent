@@ -1,186 +1,93 @@
-#Team Name- Agentic RAG-E
-#Problem Statement Title-Autonomous Incident-to-Fix Engineering Agent
+# AutoResolve AI
 
-# DevGuardian Dashboard
+[![Version](https://img.shields.io/visual-studio-marketplace/v/your-publisher.autoresolve-ai)](https://marketplace.visualstudio.com/items?itemName=your-publisher.autoresolve-ai)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-An intelligent incident investigation and code analysis platform powered by AI. DevGuardian helps development teams quickly identify, analyze, and resolve production incidents with automated root cause analysis and intelligent fix suggestions.
+**AutoResolve AI** is an autonomous incident-to-fix framework implemented as a VS Code Extension. It seamlessly bridges the gap between production incidents and code resolution by orchestrating a suite of powerful AI agents. 
 
-## 📋 Overview
-
-The DevGuardian Dashboard is a modern web application designed to streamline incident management and code analysis workflows. It provides real-time visibility into system incidents, automated code analysis, AI-powered explanations, and intelligent fix recommendations.
-
-**Design Reference:** [Figma Design](https://www.figma.com/design/wvgMCPsr2acj3Z1t70A8Ge/Design-DevGuardian-Dashboard)
-
-## ✨ Features
-
-- **Dashboard**: Real-time overview of system health and incident metrics
-- **Incident Management**: Track, analyze, and manage production incidents
-- **Code Analysis**: Automated code diff and impact analysis
-- **AI-Powered Explanations**: Machine learning-driven root cause analysis
-- **Fix Suggestions**: Intelligent recommendations for resolving issues
-- **Test Results**: Comprehensive test execution and validation tracking
-- **Reports**: Generate and export incident reports
-- **Settings**: Configurable system preferences and integrations
-- **Authentication**: Secure user authentication and session management
-- **Responsive Design**: Dark theme optimized for developer workflows
-
-## 🛠️ Tech Stack
-
-- **Frontend Framework**: [React 19](https://react.dev/) with TypeScript
-- **Build Tool**: [Vite](https://vitejs.dev/)
-- **Routing**: [React Router](https://reactrouter.com/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **UI Components**: Custom component library with shadcn/ui patterns
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Toast Notifications**: [Sonner](https://sonner.emilkowal.sk/)
-- **CSS Processing**: PostCSS
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js 16.x or higher
-- npm or yarn package manager
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd "Design AutoResolve AI Dashboard"
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-
-   The application will be available at `http://localhost:5173`
-
-### Available Scripts
-
-- `npm run dev` - Start development server with hot module replacement
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build locally
-- `npm run lint` - Run ESLint (if configured)
-
-## 📁 Project Structure
-
-```
-src/
-├── app/
-│   ├── components/
-│   │   ├── figma/              # Figma integration components
-│   │   ├── incident/           # Incident-related components
-│   │   │   ├── ai-explanation-panel.tsx
-│   │   │   ├── code-diff-viewer.tsx
-│   │   │   ├── error-log-panel.tsx
-│   │   │   ├── incident-summary-card.tsx
-│   │   │   ├── incident-timeline.tsx
-│   │   │   ├── root-cause-graph.tsx
-│   │   │   └── test-validation-panel.tsx
-│   │   ├── layouts/            # Layout components
-│   │   ├── navigation/         # Header and sidebar navigation
-│   │   ├── pages/              # Page components
-│   │   │   ├── authentication-page.tsx
-│   │   │   ├── code-analysis-page.tsx
-│   │   │   ├── dashboard-page.tsx
-│   │   │   ├── fix-suggestions-page.tsx
-│   │   │   ├── incidents-page.tsx
-│   │   │   ├── reports-page.tsx
-│   │   │   ├── settings-page.tsx
-│   │   │   └── test-results-page.tsx
-│   │   └── ui/                 # Reusable UI components
-│   ├── data/                   # Mock data and constants
-│   ├── App.tsx                 # Main application component
-│   └── routes.tsx              # Route configuration
-├── styles/                     # Global and theme styles
-│   ├── custom.css
-│   ├── fonts.css
-│   ├── index.css
-│   ├── tailwind.css
-│   └── theme.css
-└── main.tsx                    # Application entry point
-```
-
-## 🗺️ Navigation Routes
-
-The application includes the following main routes:
-
-- `/` - Landing page
-- `/auth` - Authentication page
-- `/dashboard` - Main dashboard
-- `/dashboard/incidents` - Incidents listing and management
-- `/dashboard/code-analysis` - Code analysis view
-- `/dashboard/fix-suggestions` - AI-powered fix recommendations
-- `/dashboard/test-results` - Test execution results
-- `/dashboard/reports` - Generated reports
-- `/dashboard/settings` - Application settings
-
-## 🎨 Design System
-
-The application uses a dark theme optimized for developer workflows with:
-- **Primary Colors**: Purple and Cyan gradients
-- **Background**: Deep dark (#010409)
-- **Borders**: Subtle gray (#30363d)
-- **Text**: Light gray (#e6edf3) to white
-- **Accent**: Blue (#58a6ff)
-- **Success**: Green (#3fb950)
-
-## 🔧 Configuration
-
-### Vite Configuration
-Standard Vite configuration for React with TypeScript support (see `vite.config.ts`).
-
-### Tailwind CSS
-Custom Tailwind configuration for consistent styling across the dashboard (see `tailwind.config.js` if present).
-
-### PostCSS
-Configured for Tailwind CSS processing (see `postcss.config.mjs`).
-
-## 📦 Key Dependencies
-
-- `react-router`: Client-side routing
-- `lucide-react`: Icon library
-- `sonner`: Toast notifications
-- `tailwindcss`: Utility-first CSS framework
-- Additional UI component libraries as configured
-
-## 🚢 Deployment
-
-To build for production:
-
-```bash
-npm run build
-```
-
-The optimized build output will be in the `dist/` directory, ready for deployment to any static hosting service.
-
-## 📄 License
-
-This project is part of the Design DevGuardian initiative. See [ATTRIBUTIONS.md](./ATTRIBUTIONS.md) for detailed attribution information.
-
-## 📚 Additional Resources
-
-- **Design Files**: [Figma Project](https://www.figma.com/design/wvgMCPsr2acj3Z1t70A8Ge/Design-DevGuardian-Dashboard)
-- **Guidelines**: See [Guidelines.md](./guidelines/Guidelines.md) for design and development guidelines
-- **React Documentation**: https://react.dev/
-- **Tailwind CSS**: https://tailwindcss.com/docs
-- **React Router**: https://reactrouter.com/
-
-## 💡 Development Tips
-
-1. **Component Organization**: New components should be organized in their respective category folders
-2. **Styling**: Use Tailwind CSS utility classes; avoid inline styles where possible
-3. **Icons**: Use Lucide React for consistent iconography
-4. **State Management**: For complex state, consider implementing Redux or Zustand
-5. **Type Safety**: Ensure TypeScript types are properly defined for all props and data structures
+Whether you are running **Google Antigravity**, **Gemini CLI**, **GitHub Copilot**, or cloud models like **OpenRouter (GPT-4o-mini)**, AutoResolve AI delegates tasks to the best agent for the job. It reads incident reports, investigates your codebase, finds the root cause, applies fixes, runs validation tests, and opens a GitHub Pull Request—all without leaving your editor.
 
 ---
 
-**DevGuardian Dashboard** - Transforming incident investigation with AI-powered insights.
+## 🚀 Features
+
+- **Multi-Agent Orchestration**: Connects with your local and cloud AI coding assistants.
+  - **Google Antigravity**: For advanced, multi-step agentic codebase refactoring.
+  - **Gemini CLI**: For fast, local terminal-driven command execution and scripting.
+  - **GitHub Copilot**: For inline code generation and autocomplete during the fix phase.
+  - **OpenRouter (GPT-4o-mini)**: For robust LLM reasoning and root cause analysis.
+- **Incident Dashboard**: View and manage production incidents directly in a VS Code webview panel.
+- **Autonomous Agent Workflow**:
+  1. **Parse**: Understands the incident details from JSON logs.
+  2. **Locate**: Uses workspace tools to find the relevant code files.
+  3. **Root Cause Analysis (RCA)**: Diagnoses the underlying issue.
+  4. **Fix**: Autonomously applies the necessary code changes.
+  5. **Validate**: Runs your project's tests to ensure the fix is correct.
+  6. **PR Creation**: Commits the changes and opens a GitHub Pull Request.
+- **Local SQLite Tracking**: Keeps track of incident statuses (e.g., pending, fixing, resolved).
+- **Customizable Execution**: Run the framework in various modes (`parse`, `rca`, `fix`, `validate`, `pr`, or `full`).
+
+## 🛠 Prerequisites
+
+- **VS Code**: Version 1.85.0 or higher.
+- **Node.js**: Installed in your environment (for running tests/compilation).
+- **Agent Dependencies**:
+  - *OpenRouter*: API Key for cloud-based reasoning.
+  - *Gemini CLI*: Installed globally and authenticated locally.
+  - *Antigravity*: Active workspace configuration.
+  - *GitHub Copilot*: Official extension installed and active in VS Code.
+- **GitHub Personal Access Token (PAT)**: To allow the extension to create branches and PRs automatically.
+
+## 📦 Installation
+
+*(If you are developing or sideloading the extension)*
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/autoresolve-platform.git
+   cd autoresolve-platform
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Compile the extension:
+   ```bash
+   npm run compile
+   ```
+4. Press `F5` in VS Code to open a new window with the extension loaded.
+
+## ⚙️ Configuration
+
+Configure the extension by going to VS Code **Settings** (`Cmd/Ctrl + ,`) and searching for `AutoResolve AI`:
+
+- **`autoresolve.githubToken`**: Your GitHub Personal Access Token (PAT) with `repo` permissions to create branches and PRs.
+- **`autoresolve.githubRepo`**: The target GitHub repository in `owner/repo` format (e.g., `alokpal2904/shopstack-platform`).
+- **`autoresolve.incidentsPath`**: The folder containing incident JSON files, relative to your workspace root (default: `incidents`).
+- **`autoresolve.preferredAgent`**: Choose your primary orchestrator (e.g., `antigravity`, `openrouter`, `gemini`).
+
+### Setting the API Key
+
+For cloud fallbacks, you must set your OpenRouter API key securely in VS Code's secret storage:
+1. Open the Command Palette (`Cmd/Ctrl + Shift + P`).
+2. Type and select **AutoResolve: Set OpenRouter API Key**.
+3. Paste your OpenRouter API key.
+
+## 🎯 Usage
+
+1. **Load Incidents**: Ensure your workspace has an `incidents/` directory containing incident JSON files.
+2. **Open the Panel**: Open the Command Palette (`Cmd/Ctrl + Shift + P`) and select **AutoResolve: Open Incident Panel**.
+3. **Select an Incident**: The webview panel will display a list of loaded incidents.
+4. **Run the Agent**: Choose your desired mode (e.g., Full Workflow, RCA only) and let the orchestrator delegate to Antigravity, Gemini CLI, or Copilot to investigate and fix the code.
+5. **Review**: Watch the agent's thought process and tool executions in real-time. Once finished, review the generated GitHub PR!
+
+## 🏗 Architecture
+
+- **Extension Core (`src/extension.ts`)**: Manages the VS Code lifecycle, secret storage, and panel initialization.
+- **Agent Orchestrator (`src/agent.ts`)**: The brain of the operation. Routes tasks to connected local agents (Antigravity/Gemini CLI) or cloud APIs (OpenRouter) based on the workflow stage.
+- **Tools (`src/tools.ts`)**: Defines the unified capabilities interface for the agents (`read_file`, `write_file`, `list_files`, `run_command`, `create_github_pr`).
+- **Webview Panel (`src/panel.ts`)**: The interactive UI for users to monitor incidents and agent progress.
+- **Database (`src/db.ts`)**: Uses `sqlite3` to persist incident state locally.
+
+## 📄 License
+
+This project is licensed under the MIT License.
